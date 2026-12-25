@@ -1,13 +1,41 @@
 <!DOCTYPE html>
-<html lang="tn">
+<html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <title>My Web</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สิรภพ จินดาพล | My Web</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 id ="title">My Profile</h1>
-    <p class="name">สิรภพ จินดาพล</p>
-    <img src="images/profile.jpeg" alt="รูปโปรไฟล์" width="120">
+  <header class="site-header">
+    <p class="logo">My Web</p>
+    <nav class="site-nav">
+      <a href="#profile">หน้าแรก</a>
+      <a href="#skills">ทักษะ</a>
+      <a href="#contact">ติดต่อ</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card profile-card" id="profile">
+      <img src="images/profile.jpeg" alt="รูปโปรไฟล์"
+        width="120" height="120">
+      <h1>สิรภพ จินดาพล</h1>
+      <p class="role">นักศึกษาปี 3 | สาขาคณิตศาสตร์เชิงวิทยาการคอมพิวเตอร์</p>
+      <p class="bio">สนใจการพัฒนาเว็บ ดูผลงานได้ที่
+        <a href="https://github.com/6704022612536SirapobJindapon">GitHub</a>
+      </p>
+      <a class="button" href="#contact">ติดต่อเฟิร์ส</a>
+    </section>
+    <section class="card skills" id="skills">
+      <h2>ทักษะ</h2>
+      <ul class="tag-list">
+        <li>HTML</li><li>CSS</li><li>Git</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer" id="contact">
+    ติดต่อผ่าน GitHub | © 2026 สิรภพ จินดาพล</footer>
 </body>
 </html>
